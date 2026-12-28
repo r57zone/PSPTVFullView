@@ -9,8 +9,7 @@ For some reason, Sony's engineers decided to restrict the image to the central a
 ## Screenshots
 [![Before and after photos](https://github.com/user-attachments/assets/18076875-7c58-4f3a-89da-793a82cdfe19)](https://github.com/user-attachments/assets/38bec118-27b4-4f2e-bc62-058d566d870b)
 
-[![Menu photos]
-(https://github.com/user-attachments/assets/3b2b3802-0b52-492f-b431-ab2a9186ff80)](https://github.com/user-attachments/assets/d205f853-d4ba-42a8-9cf5-c77885089b84)
+[![Menu photos](https://github.com/user-attachments/assets/3b2b3802-0b52-492f-b431-ab2a9186ff80)](https://github.com/user-attachments/assets/d205f853-d4ba-42a8-9cf5-c77885089b84)
 
 ## Features
 
